@@ -1,0 +1,32 @@
+MaxIT=500000
+xAB=1.5000e-01,Nm=100,NA=35,NB=65
+NA_chg=1,NA_chg_check=1,N_ctr=1,f_chg= 2.857e-02
+
+lx= 1.700e+01,ly= 1.700e+01,lz= 1.700e+01
+Nx=48,Ny=48,Nz=48
+dx= 3.542e-01,dy= 3.542e-01,dz= 3.542e-01
+b0=  1.00e+00,v0=  2.00e-01,p0= 5.000e+00
+ave_phi_plus= 0.000e+00,ave_phi_minus= 0.000e+00,ave_phi_P= 9.944e-01,ave_phi_ctr= 5.623e-03
+ave_rho_plus= 0.000e+00,ave_rho_minus= 0.000e+00,ave_rho_P= 4.972e+00,ave_rho_ctr= 4.972e-02
+
+Z_plus=  1.00e+00,Z_minus= -1.00e+00,Z_polym=  1.00e+00,Z_ctr= -1.00e+00
+a_plus= 1.000e-01,a_minus= 3.000e-01,a_polym= 3.000e-01,a_ctr= 3.000e-01
+v_plus= 4.189e-03,v_minus= 1.131e-01,v_ctr= 1.131e-01
+v_plus_ratio= 2.094e-02,v_minus_ratio= 5.655e-01,v_ctr_ratio= 5.655e-01
+eps_r_A=  7.50e+00,eps_r_B=  7.50e+00
+eps_A=1.3352e-02,eps_B=1.3352e-02
+phB_bulk=0.00000e+00
+A_r= 2.300e-16
+wopt= 1.000e-02,wcmp= 2.000e+00
+err_max_InComp=1.0000e-05,err_max_FreeE=1.0000e-09
+wopt_PB=4.0000e-03,Sm_PB=1.0000e-07,MaxIT_PB=1
+PB_step=1
+kappa_bulk=0.0000e+00,u2_plus=0.0000e+00,u2_minus=0.0000e+00,u2_ctr=0.0000e+00
+wopt_u= 2.000e-03,G_k_max=  1.00e+04,G_Nk=52
+MaxIT_Green_ADI=1,Step_u_L=1000
+R_Green= 4.000e+00
+Nx_Green=22,Ny_Green=22,Nz_Green=22,NxNyNz_Green=10648
+Step_elec_correl=20000
+Read W initial
+with self energy
+with long-term, Dim_Morphology=3
